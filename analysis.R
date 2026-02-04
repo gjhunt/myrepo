@@ -1,3 +1,3 @@
-x <- norm(10)
+x <- rexp(10)
 y <- x^2
 plot(x,y)
